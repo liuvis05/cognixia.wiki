@@ -13,6 +13,7 @@ Jenkins
 Creating free style projects
 Adding cron jobs 
 Notifications
+Pluggings
 Upstream and downstream jobs
 Build trigger
 Add users
