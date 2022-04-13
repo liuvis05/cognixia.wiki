@@ -7,3 +7,13 @@ creating branches
 creating upstream
 creating issues
 creating pull requests
+
+Jenkins
+
+Creating free style projects
+Adding cron jobs 
+Notifications
+Upstream and downstream jobs
+Build trigger
+Add users
+Configure security
